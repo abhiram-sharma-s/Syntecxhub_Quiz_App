@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interview Quiz App | Dark Theme</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="quiz-container">
+    <header class="quiz-header">
+      <h1>Front-End Interview Quiz</h1>
+      <p id="progress-text" class="progress-text">Question 1 of 6</p>
+      <div class="progress-bar" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+    </header>
+
+    <section id="quiz-screen" class="quiz-screen fade-in">
+      <h2 id="question-text" class="question-text">Loading question...</h2>
+      <div id="options-list" class="options-list" role="radiogroup" aria-label="Answer options"></div>
+      <p id="warning-text" class="warning-text" aria-live="polite"></p>
+
+      <div class="quiz-actions">
+        <button id="prev-btn" type="button" class="btn btn-secondary">Previous</button>
+        <div class="nav-right">
+          <button id="next-btn" type="button" class="btn btn-primary">Next</button>
+          <button id="submit-btn" type="button" class="btn btn-submit" hidden>Submit</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="result-screen" class="result-screen fade-in" hidden>
+      <h2>Test Summary</h2>
+      <p id="score-text" class="score-text">Your Score: 0 / 0</p>
+      <p id="score-message" class="score-message"></p>
+
+      <div id="review-list" class="review-list" aria-label="Detailed test breakdown"></div>
+
+      <button id="restart-btn" type="button" class="btn btn-primary restart-btn">Restart Quiz</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
